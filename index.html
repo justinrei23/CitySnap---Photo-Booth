@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CitySnap: Photo Booth</title>
+    <meta name="description" content="CitySnap PhotoBooth - Capture your moments with a timer!">
+    <meta name="keywords" content="CitySnap, PhotoBooth, Camera, Timer, Photos">
+    <meta name="author" content="CitySnap Team">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="Hdhadas.ico" type="image/x-icon">
+</head>
+
+<body>
+    <div class="container">
+        <h1>CitySnap - PhotoBooth</h1>
+        <p>Click the capture button to take a photo!</p>
+        <video autoplay id="video"></video>
+        <div class="controls">
+            <input type="number" min="0" placeholder="Timer (Sec)" id="timer">
+            <button id="capture-btn">Capture</button>
+        </div>
+        <div id="photos"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

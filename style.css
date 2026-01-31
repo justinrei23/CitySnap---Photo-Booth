@@ -1,0 +1,203 @@
+/* Main CSS File  */
+
+@import url("https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Bebas+Neue&family=Bitcount+Single:wght@100..900&family=Chango&family=Comic+Relief:wght@400;700&family=Handlee&family=Oswald:wght@200..700&family=Roboto+Slab:wght@100..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("CitySnap.jpg");
+  background-repeat: repeat;
+  background-size: 100% 100%;
+  background-size: cover;
+  height: 100vh;
+  margin: 0;
+  font-family: "Bitcount Single", sans-serif;
+  letter-spacing: 2px;
+}
+
+h1 {
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 4px #000;
+  font-size: 45px;
+  margin-top: 0;
+}
+
+p {
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 4px #000;
+  font-size: 20px;
+  line-height: 0;
+}
+
+.container {
+  text-align: center;
+  width: 800px;
+  height: 600px;
+}
+
+video {
+  border: solid 3px #ffffff;
+  width: 640px;
+  height: 480px;
+}
+
+.controls {
+  margin-top: 10px;
+}
+
+.controls input {
+  padding: 5px;
+  width: 100px;
+  margin-right: 10px;
+  border: solid 2px #ffffff;
+  background-color: rgb(55, 75, 255);
+  border-radius: 5px;
+  font-family: "Bitcount Single", sans-serif;
+  color: white;
+}
+
+.controls button {
+  padding: 10px 20px;
+  cursor: pointer;
+  border: solid 2px #ffffff;
+  background-color: rgb(55, 75, 255);
+  border-radius: 5px;
+  font-family: "Bitcount Single", sans-serif;
+  letter-spacing: 2px;
+  color: white;
+}
+
+.controls button:hover,
+.controls input:hover {
+  background-color: rgb(75, 95, 255);
+}
+
+#photos {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.photo {
+  margin: 10px;
+  position: relative;
+  border: solid 2px #ffffff;
+}
+
+.photo img {
+  width: 160px;
+  height: 120px;
+  border: solid 2px #ffffff;
+}
+
+.photo button {
+  position: absolute;
+  bottom: 5px;
+  left: 27.5%;
+  padding: 5px;
+  cursor: pointer;
+  background-color: white;
+  border-radius: 5px;
+}
+
+.photo button:hover {
+  background-color: #ddd;
+}
+
+/* Responsive Design */
+
+@media screen and (orientation: portrait) and (max-width: 1024px) {
+  .container {
+    width: 100%;
+    height: auto;
+  }
+
+  video {
+    width: 100%;
+    height: auto;
+  }
+
+  .photo img {
+    width: 100px;
+    height: auto;
+  }
+
+  body {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 20px;
+  }
+
+  .photo button {
+    scale: 0.8;
+    position: absolute;
+    left: 15px;
+  }
+}
+
+@media screen and (orientation: landscape) and (max-width: 1024px) {
+  .container {
+    width: auto;
+    height: 100%;
+  }
+
+  video {
+    width: auto;
+    height: 100%;
+  }
+
+  .photo img {
+    width: auto;
+    height: 100px;
+  }
+
+  .photo {
+    position: relative;
+    bottom: 150px;
+  }
+
+  body {
+    margin: 25px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  p {
+    font-size: 13px;
+  }
+
+  video {
+    scale: 0.5;
+    position: relative;
+    bottom: 60px;
+  }
+
+  .controls input {
+    position: relative;
+    bottom: 150px;
+  }
+
+  .controls button {
+    position: relative;
+    bottom: 150px;
+  }
+
+  .photo button {
+    scale: 0.8;
+    position: absolute;
+    left: 30px;
+  }
+}
